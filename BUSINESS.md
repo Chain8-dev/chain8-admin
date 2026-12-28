@@ -7,7 +7,7 @@ SPDX-License-Identifier: Apache-2.0
 
 # Chain8:Admin - Business Requirements & Functionality
 
-> Audience: product owners and business analysts. See [architecture](README.md)
+> Audience: product owners and business analysts. See [architecture](https://github.com/Chain8-dev/chain8-admin/blob/main/README.md)
 > and [detailed design](DESIGN.md).
 
 ## 1. Business Purpose

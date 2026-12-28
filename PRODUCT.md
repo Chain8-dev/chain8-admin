@@ -51,5 +51,5 @@ the Sentin8 BFF proxy with a staff session.
 
 ## Full documentation
 
-See [architecture](README.md), [detailed design](DESIGN.md), [business
+See [architecture](https://github.com/Chain8-dev/chain8-admin/blob/main/README.md), [detailed design](DESIGN.md), [business
 requirements](BUSINESS.md) and the [security model](SECURITY.md).
