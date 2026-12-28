@@ -1,0 +1,204 @@
+{
+  "vertical": "chain8",
+  "services": [],
+  "apps": [
+    {
+      "slug": "admin",
+      "web_dir": "build/web",
+      "listing": {
+        "app_name": "Chain8:Admin",
+        "app_slug": "chain8-admin",
+        "description": "Chain8 operator console: service health, account balances, supply and day closes, committed blocks, issuance and redemption, the reserve par test, and the regulatory surfaces - all through the Sentin8 BFF proxy.",
+        "supports_dcr": true,
+        "visibility": "public",
+        "status": "published",
+        "auth_mode": "staff",
+        "allow_signup": false,
+        "oauth_defaults": {
+          "grant_types": [
+            "authorization_code",
+            "refresh_token"
+          ],
+          "response_types": [
+            "code"
+          ],
+          "token_endpoint_auth_method": "none",
+          "scopes": [
+            "openid",
+            "profile",
+            "email",
+            "offline_access",
+            "chain8:node:accounts:read",
+            "chain8:node:accounts:admin",
+            "chain8:node:supply:read",
+            "chain8:node:blocks:read",
+            "chain8:node:blocks:write",
+            "chain8:node:operations:read",
+            "chain8:node:operations:write",
+            "chain8:node:transfers:write",
+            "chain8:node:mints:write",
+            "chain8:node:redemptions:write",
+            "chain8:node:votes:write",
+            "chain8:node:validators:write",
+            "chain8:node:genesis:write",
+            "chain8:issuer:requests:read",
+            "chain8:issuer:mints:write",
+            "chain8:issuer:redemptions:write",
+            "chain8:issuer:limits:write",
+            "chain8:reserve:checks:read",
+            "chain8:reserve:checks:write",
+            "chain8:reserve:attestations:read",
+            "chain8:regulatory:filings:read",
+            "chain8:regulatory:filings:write",
+            "chain8:regulatory:incidents:write",
+            "chain8:regulatory:changes:write",
+            "chain8:regulatory:complaints:read",
+            "chain8:regulatory:complaints:write",
+            "chain8:regulatory:policies:read",
+            "chain8:regulatory:policies:write",
+            "chain8:regulatory:records:read",
+            "chain8:regulatory:records:write",
+            "chain8:regulatory:schedules:write",
+            "sentin8:keys:key:read"
+          ],
+          "consent_required": false
+        },
+        "roles": [
+          {
+            "name": "chain8-issuer-operator",
+            "description": "Issuer operator - issuance, redemption, claims, daily limits, account admission and reserve review.",
+            "scopes": [
+              "openid",
+              "profile",
+              "email",
+              "offline_access",
+              "chain8:node:accounts:read",
+              "chain8:node:accounts:admin",
+              "chain8:node:supply:read",
+              "chain8:node:blocks:read",
+              "chain8:node:operations:read",
+              "chain8:node:mints:write",
+              "chain8:node:redemptions:write",
+              "chain8:issuer:requests:read",
+              "chain8:issuer:mints:write",
+              "chain8:issuer:redemptions:write",
+              "chain8:issuer:limits:write",
+              "chain8:reserve:checks:read",
+              "chain8:reserve:attestations:read"
+            ]
+          },
+          {
+            "name": "chain8-compliance-officer",
+            "description": "Compliance officer - admission and freeze review, supply and day closes, incidents and significant changes.",
+            "scopes": [
+              "openid",
+              "profile",
+              "email",
+              "offline_access",
+              "chain8:node:accounts:read",
+              "chain8:node:accounts:admin",
+              "chain8:node:supply:read",
+              "chain8:node:blocks:read",
+              "chain8:regulatory:incidents:write",
+              "chain8:regulatory:changes:write",
+              "chain8:regulatory:complaints:read",
+              "chain8:regulatory:complaints:write",
+              "chain8:regulatory:records:read"
+            ]
+          },
+          {
+            "name": "chain8-validator-operator",
+            "description": "Validator operator - block and state-root inspection, validator-set and vote review.",
+            "scopes": [
+              "openid",
+              "profile",
+              "email",
+              "offline_access",
+              "chain8:node:blocks:read",
+              "chain8:node:accounts:read",
+              "chain8:node:operations:read",
+              "chain8:node:supply:read",
+              "chain8:node:validators:write",
+              "chain8:node:votes:write"
+            ]
+          },
+          {
+            "name": "chain8-regulatory-officer",
+            "description": "Regulator-facing officer - filing generation and submission, policy publication, complaints and retention records.",
+            "scopes": [
+              "openid",
+              "profile",
+              "email",
+              "offline_access",
+              "chain8:node:supply:read",
+              "chain8:node:blocks:read",
+              "chain8:regulatory:filings:read",
+              "chain8:regulatory:filings:write",
+              "chain8:regulatory:policies:read",
+              "chain8:regulatory:policies:write",
+              "chain8:regulatory:complaints:read",
+              "chain8:regulatory:complaints:write",
+              "chain8:regulatory:records:read",
+              "chain8:regulatory:records:write",
+              "chain8:regulatory:schedules:write"
+            ]
+          },
+          {
+            "name": "chain8-custodian-operations",
+            "description": "Custodian operations - par-check and attestation review for an asset-day.",
+            "scopes": [
+              "openid",
+              "profile",
+              "email",
+              "offline_access",
+              "chain8:reserve:checks:read",
+              "chain8:reserve:attestations:read"
+            ]
+          },
+          {
+            "name": "chain8-admin-console",
+            "description": "Chain8:Admin console operator - the full console across node, issuer, reserve and regulatory, plus protocol key inspection.",
+            "scopes": [
+              "openid",
+              "profile",
+              "email",
+              "offline_access",
+              "chain8:node:accounts:read",
+              "chain8:node:accounts:admin",
+              "chain8:node:supply:read",
+              "chain8:node:blocks:read",
+              "chain8:node:blocks:write",
+              "chain8:node:operations:read",
+              "chain8:node:operations:write",
+              "chain8:node:transfers:write",
+              "chain8:node:mints:write",
+              "chain8:node:redemptions:write",
+              "chain8:node:votes:write",
+              "chain8:node:validators:write",
+              "chain8:node:genesis:write",
+              "chain8:issuer:requests:read",
+              "chain8:issuer:mints:write",
+              "chain8:issuer:redemptions:write",
+              "chain8:issuer:limits:write",
+              "chain8:reserve:checks:read",
+              "chain8:reserve:checks:write",
+              "chain8:reserve:attestations:read",
+              "chain8:regulatory:filings:read",
+              "chain8:regulatory:filings:write",
+              "chain8:regulatory:incidents:write",
+              "chain8:regulatory:changes:write",
+              "chain8:regulatory:complaints:read",
+              "chain8:regulatory:complaints:write",
+              "chain8:regulatory:policies:read",
+              "chain8:regulatory:policies:write",
+              "chain8:regulatory:records:read",
+              "chain8:regulatory:records:write",
+              "chain8:regulatory:schedules:write",
+              "sentin8:keys:key:read"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
